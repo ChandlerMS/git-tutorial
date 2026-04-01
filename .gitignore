@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.npm/
+
+# HubSpot CLI specific (Never push your API keys!)
+hubspot.config.yml
+.hscfg
+.env
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Build outputs
+dist/
+
+node_modules
+tmp
+context
+coverage
+hubspot.config.yml
+hubspot.config.yaml
+lerna-debug.log
+npm-debug.log
+npm-debug.log.*
+*.log
+.DS_Store
+coverage
